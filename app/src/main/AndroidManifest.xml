@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ocp.app_ocp">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="OCP Intervention Manager"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.App_OCP"
+        android:supportsRtl="true">
+
+        <!-- LOGIN ACTIVITY (App start point) -->
+        <activity
+            android:name=".ui.activities.LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- SIGN UP ACTIVITY -->
+        <activity
+            android:name=".ui.activities.SignUpActivity"
+            android:exported="false" />
+
+        <!-- MAIN ACTIVITY (Shown after login) -->
+        <activity
+            android:name=".ui.activities.MainActivity"
+            android:exported="false" />
+
+        <!-- DASHBOARD -->
+        <activity
+            android:name=".ui.activities.DashboardActivity"
+            android:exported="false" />
+
+        <!-- ADD INTERVENTION -->
+        <activity
+            android:name=".ui.activities.AddInterventionActivity"
+            android:exported="false" />
+
+        <!-- INTERVENTION DETAIL -->
+        <activity
+            android:name=".ui.activities.InterventionDetailActivity"
+            android:exported="false" />
+
+        <!-- EDIT INTERVENTION -->
+        <activity
+            android:name=".ui.activities.EditInterventionActivity"
+            android:exported="false" />
+
+        <!-- EQUIPEMENT MANAGEMENT -->
+        <activity
+            android:name=".ui.activities.EquipementActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

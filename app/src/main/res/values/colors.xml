@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#00693E</color>
+    <color name="primary_light">#1B8F5E</color>
+    <color name="primary_dark">#004D2C</color>
+
+    <!-- Accent Colors -->
+    <color name="teal">#00A19B</color>
+    <color name="light_green">#8DC63F</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="dark_gray">#4A4A4A</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="gray">#E0E0E0</color>
+
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="error">#B3261E</color>
+    <color name="success">#00693E</color>
+
+    <!-- Legacy colors -->
+    <color name="my_light_primary">#00693E</color>
+    <color name="my_dark_primary">#004D2C</color>
+</resources>
